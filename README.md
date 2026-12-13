@@ -2,7 +2,7 @@
 
 Demo exploratory testing of two small Python command-line tools (copied into `app/`).
 
-**Result:** 10 test cases, 4 passed, 6 failed, 6 bugs logged.
+**Result:** 10 test cases, 4 passed, 6 failed, 6 bugs logged. BUG-01 has since been fixed and retested.
 
 - [Test charters](TEST_CHARTERS.md)
 - [Test cases](TEST_CASES.md)
